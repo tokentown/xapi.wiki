@@ -1,5 +1,5 @@
 # maven配置
-## `<dependency>
+`<dependency>
             <groupId>com.pandora</groupId>
             <artifactId>xapi</artifactId>
             <version>0.1.93-releases</version>
